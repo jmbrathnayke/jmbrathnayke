@@ -25,7 +25,7 @@
   <a href="mailto:janithrathnayake01@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email%20Me-Gmail-ff6b6b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=ee5253" alt="Email" style="border-radius: 12px;" />
   </a>
-   <a href="https://manujayadev.me/" target="_blank">
+   <a href="https://manujaya.tech//" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-ManujayaDev-1e90ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
   </a>
   <a href="https://medium.com/@janithrathnayake01" target="_blank">
